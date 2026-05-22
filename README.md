@@ -1,5 +1,7 @@
 # Chettinad Placeholder Images
 
+![Chettinad Placeholder Images — Banner](Full%20Width/fw_email-header_600x200.jpg)
+
 A free, open-source set of placeholder images for WordPress themes and web projects, inspired by the beautiful tile patterns of **Chettinad**, Tamil Nadu — specifically the handcrafted *Athangudi* tile tradition found in the grand *naattukotai* mansions of the region.
 
 These images are released under **CC0 1.0 Universal** — no attribution required, free for any use including commercial projects.
@@ -15,6 +17,29 @@ Most placeholder image sets are generic, forgettable, and culturally rootless. T
 ## What's Included
 
 12 images across 3 formats (PNG, JPG, WebP) = **36 files total**
+
+## Preview
+
+<table>
+  <tr>
+    <td align="center"><strong>Hero (1920 × 1080)</strong><br><img src="Full%20Width/fw_hero_1920x1080.jpg" alt="Hero Image"></td>
+    <td align="center"><strong>Page Banner (1600 × 500)</strong><br><img src="Full%20Width/fw_banner_1600x500.jpg" alt="Page Banner"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Blog Featured (1200 × 630)</strong><br><img src="Content%20-%20Social/cs_blog-featured_1200x630.jpg" alt="Blog Featured Image"></td>
+    <td align="center"><strong>Twitter / X Card (1200 × 675)</strong><br><img src="Content%20-%20Social/cs_twitter-card_1200x675.jpg" alt="Twitter Card"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Social Square (1080 × 1080)</strong><br><img src="Content%20-%20Social/cs_social-square_1080x1080.jpg" alt="Social Square"></td>
+    <td align="center"><strong>Gallery (1200 × 900)</strong><br><img src="Content%20-%20Social/cs_gallery_1200x900.jpg" alt="Gallery Image"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Product (800 × 800)</strong><br><img src="UI/ui_product_800x800.jpg" alt="Product Image"></td>
+    <td align="center"><strong>Author Avatar (300 × 300)</strong><br><img src="UI/ui_avatar_300x300.jpg" alt="Author Avatar"></td>
+  </tr>
+</table>
+
+---
 
 ### 📁 Full Width
 For hero images, banners, and full-bleed layouts. Based on **Pattern 1** (grid tile layout).
@@ -77,6 +102,8 @@ A complete reference for every image type, including technical specs, aspect rat
 
 Full-bleed background behind headline + CTA. Subject should be centre-safe — left/right edges get cropped on mobile.
 
+![Hero Image example](Full%20Width/fw_hero_1920x1080.jpg)
+
 ---
 
 #### Page Banner / Inner Header
@@ -89,6 +116,8 @@ Full-bleed background behind headline + CTA. Subject should be centre-safe — l
 | Safe zone | Centre 800 px |
 
 Shorter than a hero — used at the top of inner pages. Text overlay is common, so keep the centre area low-contrast.
+
+![Page Banner example](Full%20Width/fw_banner_1600x500.jpg)
 
 ---
 
@@ -103,6 +132,8 @@ Shorter than a hero — used at the top of inner pages. Text overlay is common, 
 
 Served via `srcset` on screens under 768 px wide. Portrait crop — subjects must still read clearly at narrow widths.
 
+![Mobile Hero example](Full%20Width/fw_hero-mobile_768x1024.jpg)
+
 ---
 
 #### Video Poster Image
@@ -116,6 +147,8 @@ Served via `srcset` on screens under 768 px wide. Portrait crop — subjects mus
 
 Shown before the video loads. Embed via the HTML `poster` attribute or WordPress block cover. Should look like a still frame from the video.
 
+![Video Poster example](Full%20Width/fw_video-poster_1280x720.jpg)
+
 ---
 
 #### Email Header
@@ -128,6 +161,8 @@ Shown before the video loads. Embed via the HTML `poster` attribute or WordPress
 | Alt text | Mandatory |
 
 Email clients block images by default — alt text must convey the same message as the image. Never embed critical information only in the image.
+
+![Email Header example](Full%20Width/fw_email-header_600x200.jpg)
 
 ---
 
@@ -144,6 +179,8 @@ Email clients block images by default — alt text must convey the same message 
 
 Also doubles as the OG image when no separate one is set. WordPress generates thumbnails automatically from this size.
 
+![Blog Featured Image example](Content%20-%20Social/cs_blog-featured_1200x630.jpg)
+
 ---
 
 #### Open Graph (OG) Image
@@ -156,6 +193,8 @@ Also doubles as the OG image when no separate one is set. WordPress generates th
 | Safe zone | Centre 1000 × 530 px |
 
 Used by Facebook, LinkedIn, and iMessage previews. Text and logos must stay inside the safe zone — platforms crop the outer edges.
+
+![OG Image example](Content%20-%20Social/cs_blog-featured_1200x630.jpg)
 
 ---
 
@@ -170,6 +209,8 @@ Used by Facebook, LinkedIn, and iMessage previews. Text and logos must stay insi
 
 Set via `twitter:image` meta tag. Use `summary_large_image` card type for full-width display rather than the small square preview.
 
+![Twitter Card example](Content%20-%20Social/cs_twitter-card_1200x675.jpg)
+
 ---
 
 #### Social Square / Instagram
@@ -182,6 +223,8 @@ Set via `twitter:image` meta tag. Use `summary_large_image` card type for full-w
 | Alt text | Required |
 
 Square format works across Instagram, Pinterest, and most feed embeds. Great as a shareable asset attached to posts.
+
+![Social Square example](Content%20-%20Social/cs_social-square_1080x1080.jpg)
 
 ---
 
@@ -196,6 +239,8 @@ Square format works across Instagram, Pinterest, and most feed embeds. Great as 
 
 Lightbox-ready. Square thumbs for grid display; full 4:3 opens in lightbox. Strip EXIF data before upload.
 
+![Gallery Image example](Content%20-%20Social/cs_gallery_1200x900.jpg)
+
 ---
 
 #### Card / Loop Thumbnail
@@ -208,6 +253,8 @@ Lightbox-ready. Square thumbs for grid display; full 4:3 opens in lightbox. Stri
 | Lazy load | `loading="lazy"` |
 
 Used in post loops, related posts, and category grids. 3:2 is the most versatile — works horizontal or as a near-square with a slight crop.
+
+![Loop Card example](Content%20-%20Social/cs_loop-card_400x267.jpg)
 
 ---
 
@@ -224,6 +271,8 @@ Used in post loops, related posts, and category grids. 3:2 is the most versatile
 
 Square keeps the product grid consistent. WooCommerce crops to the ratio set in Settings → Products.
 
+![Product Image example](UI/ui_product_800x800.jpg)
+
 ---
 
 #### Author Avatar
@@ -236,6 +285,8 @@ Square keeps the product grid consistent. WooCommerce crops to the ratio set in 
 | Display size | 60–120 px |
 
 Displayed at small sizes but stored large for retina screens. Circular-cropped in most themes — keep the subject centred.
+
+![Author Avatar example](UI/ui_avatar_300x300.jpg)
 
 ---
 
